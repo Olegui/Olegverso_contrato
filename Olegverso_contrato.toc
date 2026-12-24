@@ -1,0 +1,11 @@
+## Interface: 16001
+## Title: Olegverso: Contrato
+## Notes: Contrato sound pack for Olegverso.
+## Notes-ptBR: Pacote de áudios Contrato para o Olegverso.
+## Version: 1.0.0
+## Author: Oleg (assantech.com.br)
+## Category: Assan
+## IconTexture: Interface\AddOns\Olegverso\Art\Icon.tga
+## Dependencies: Olegverso
+
+Pack.lua

@@ -1,0 +1,11 @@
+package-as: Olegverso_contrato
+
+required-dependencies:
+  - olegverso
+
+ignore:
+  - media
+
+manual-changelog:
+  filename: CHANGELOG.md
+  markup-type: markdown
