@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.1
+
+- Nove áudios com nome novo ou agora na lista da pessoa certa: Avenger, Boba, Corna, Kurog e Smaga. Favoritos e automáticos continuam valendo.
+
 ## 1.1.0
 
 - Dois áudios novos no grupo Corna: "Dispela disgraça" e "Dispelaaaa".

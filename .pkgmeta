@@ -5,6 +5,7 @@ required-dependencies:
 
 ignore:
   - media
+  - ids.json
 
 manual-changelog:
   filename: CHANGELOG.md
