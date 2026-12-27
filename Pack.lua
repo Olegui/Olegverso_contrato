@@ -12,6 +12,8 @@ Olegverso.RegisterPack("contrato", "Contrato", "Interface\\AddOns\\Olegverso_con
   { "corna-cala-a-boca-cara", "Corna", "Cala a boca cara", 0.8 },
   { "corna-cala-a-boca-cara-remix", "Corna", "Cala a boca cara (remix)", 1.4 },
   { "corna-cala-a-boca-smaga-seu-merda", "Corna", "Cala a boca, Smaga seu merda", 2.2 },
+  { "corna-dispela-disgraca", "Corna", "Dispela disgraça", 1.2 },
+  { "corna-dispelaaaa", "Corna", "Dispelaaaa", 0.8 },
   { "corna-esqueci-de-mencionar-esse-detalhe", "Corna", "Esqueci de mencionar esse detalhe", 2.2 },
   { "corna-estao-de-brincadeira", "Corna", "Estão de brincadeira", 1.6 },
   { "corna-limpa-a-call-mano", "Corna", "Limpa a call mano", 1.4 },
@@ -103,4 +105,4 @@ Olegverso.RegisterPack("contrato", "Contrato", "Interface\\AddOns\\Olegverso_con
   { "tran-serio-isso", "Outros", "Tran - Sério isso", 0.8 },
   { "xmt-aiiiii", "Outros", "Xmt - Aiiiii", 1.4 },
   { "zozo-sonoplastia", "Outros", "Zozô - Sonoplastia", 0.6 },
-})
+}, true)
