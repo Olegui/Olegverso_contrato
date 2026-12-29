@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.1.2
+
+- Cinco áudios novos: "Rodz e Avenger" (Buneca), "Vamo galera concentra aí" (Corna), "20G" (Cristto), "Quero é treta" (Kurog) e "Onde vocês farmam dreamfoil" (Walk).
+- "Macho do Acordo" (Smaga) agora é a versão curta. Favoritos e automáticos continuam valendo.
+
 ## 1.1.1
 
 - Nove áudios com nome novo ou agora na lista da pessoa certa: Avenger, Boba, Corna, Kurog e Smaga. Favoritos e automáticos continuam valendo.
