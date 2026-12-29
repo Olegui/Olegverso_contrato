@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.3
+
+- Quatro áudios novos: "Vou esfregar na cara de vocês" (Bezão), "Cadê os botão" (Boba), "Funk" (Corna) e "Fiz uma macro pra você" (Helkou).
+
 ## 1.1.2
 
 - Cinco áudios novos: "Rodz e Avenger" (Buneca), "Vamo galera concentra aí" (Corna), "20G" (Cristto), "Quero é treta" (Kurog) e "Onde vocês farmam dreamfoil" (Walk).

@@ -2,7 +2,7 @@
 ## Title: Olegverso: Contrato
 ## Notes: Contrato sound pack for Olegverso.
 ## Notes-ptBR: Pacote de áudios Contrato para o Olegverso.
-## Version: 1.1.2
+## Version: 1.1.3
 ## Author: Oleg (assantech.com.br)
 ## Category: Assan
 ## IconTexture: Interface\AddOns\Olegverso\Art\Icon.tga
